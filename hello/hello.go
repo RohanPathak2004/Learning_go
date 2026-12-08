@@ -1,0 +1,18 @@
+package main
+import ("fmt"
+	"example.com/greetings"
+	"log")
+
+func main() {
+	// fmt.Println("Hello, World");
+	// fmt.Println(quote.Go());
+	log.SetPrefix("greetings: ");
+	log.SetFlags(0);
+	
+	message,err := greetings.Hello("Rohan");
+	if(err != nil) {
+		log.Fatal(err);
+	}
+	
+	fmt.Println(message);
+}
