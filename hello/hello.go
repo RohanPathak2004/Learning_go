@@ -13,6 +13,21 @@ func main() {
 	if(err != nil) {
 		log.Fatal(err);
 	}
-	
 	fmt.Println(message);
+	
+	names := []string{
+		"John Doe",
+		"Rohan Pathak",
+		"Jane Smith",
+	};
+
+	greetings,err := greetings.Hellos(names);
+
+	if err != nil {
+		log.Fatal(err);
+	}
+	fmt.
+		Println(greetings);
+	
+	
 }
